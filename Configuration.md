@@ -1,4 +1,4 @@
-# Configuration
+## Configuration
 
 ```
 language - The language to use (Included languages: en, de, es, fr, hu, it, nb-no, nl, nn-no, pt-br, ru)
