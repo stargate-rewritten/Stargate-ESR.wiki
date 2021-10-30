@@ -1,0 +1,1 @@
+Welcome to the Stargate Wiki. The wiki should give a more structured overview than the readme file.
