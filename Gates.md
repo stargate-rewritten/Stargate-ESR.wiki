@@ -2,4 +2,5 @@ This is a general page for everything having to do with gates
 
 Sections:
 * Creating a stargate
+* Using a stargate
 * Creating a custom gate layout
