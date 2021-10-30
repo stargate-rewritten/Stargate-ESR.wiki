@@ -1,4 +1,4 @@
-##### Sections:
+#### Sections:
 * [All permission nodes](#all-permission-nodes)
 * [Default permissions](#default-permissions)
 
