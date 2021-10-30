@@ -1,8 +1,8 @@
 Sections:
-* Creating a custom gate layout
-* Buttons
-* Underwater Portals
-* Economy Support
+* [Creating a custom gate layout](#creating-a-custom-gate-layout)
+* [Buttons](#buttons)
+* [Underwater Portals](#underwater-portals)
+* [Economy Support](#economy-support)
 
 ## Creating a Custom Gate Layout
 
