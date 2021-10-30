@@ -6,3 +6,4 @@ Sections:
 * [Configuration](Configuration)
 * [Message Customization](Message-Customization)
 * [Economy Support](Economy-Support)
+* [Migration](Migration)
