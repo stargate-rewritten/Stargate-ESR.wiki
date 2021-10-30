@@ -25,6 +25,8 @@ Welcome to the Stargate Wiki. The wiki should give a more structured overview th
 
 Sections:
 * [Permissions](Permissions)
+    * [All permission nodes](#all-permission-nodes)
+    * [Default permissions](#default-permissions)
 * [Gates](Gates)
     * [Creating a stargate](Creating-a-stargate)
         * [Building a gate](#building-a-gate)
