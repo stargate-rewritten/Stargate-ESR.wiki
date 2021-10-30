@@ -1,4 +1,4 @@
-Sections:
+#### Sections:
 * [Creating a custom gate layout](#creating-a-custom-gate-layout)
 * [Buttons](#buttons)
 * [Underwater Portals](#underwater-portals)
