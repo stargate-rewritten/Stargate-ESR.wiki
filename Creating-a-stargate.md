@@ -1,5 +1,5 @@
 Sections:
-* Building a gate
+* [Building a gate](#building-a-gate)
 * Sign layout
 * Gate networks
 * Fixed gates
