@@ -23,7 +23,7 @@ version of Stargate compliant with Spigot 1.17, even if it means changing the en
 
 Welcome to the Stargate Wiki. The wiki should give a more structured overview than the readme file.
 
-Sections:
+#### Sections:
 * [Permissions](Permissions)
     * [All permission nodes](#all-permission-nodes)
     * [Default permissions](#default-permissions)
