@@ -43,3 +43,4 @@ Sections:
 * [Configuration](Configuration)
 * [Message Customization](Message-Customization)
 * [Migration](Migration)
+* [API](API)
