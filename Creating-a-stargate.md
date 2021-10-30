@@ -1,7 +1,7 @@
 Sections:
 * [Building a gate](#building-a-gate)
 * [Sign layout](#sign-layout)
-* Gate networks
+* [Gate networks](#gate-networks)
 * Fixed gates
 * Hidden Gates
 
