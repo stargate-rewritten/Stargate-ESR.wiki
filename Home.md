@@ -38,5 +38,4 @@ Sections:
     * [Creating a custom gate layout](Creating-a-custom-gate-layout)
 * [Configuration](Configuration)
 * [Message Customization](Message-Customization)
-* [Economy Support](Economy-Support)
 * [Migration](Migration)
