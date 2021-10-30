@@ -26,6 +26,9 @@ Welcome to the Stargate Wiki. The wiki should give a more structured overview th
 Sections:
 * [Permissions](Permissions)
 * [Gates](Gates)
+    * [Creating a stargate](Creating-a-stargate)
+    * [Using a stargate](Using-a-stargate)
+    * [Creating a custom gate layout](Creating-a-custom-gate-layout)
 * [Configuration](Configuration)
 * [Message Customization](Message-Customization)
 * [Economy Support](Economy-Support)
