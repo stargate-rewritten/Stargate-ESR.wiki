@@ -1,3 +1,5 @@
+## All permission nodes
+
 Here's a list of all available permissions with usage information:
 
 ```
@@ -42,6 +44,8 @@ stargate.admin -- Allow all admin features (Hidden/Private only so far)
   stargate.admin.bungee -- Allow the creation of BungeeCord stargates (U option)
   stargate.admin.reload -- Allow use of the reload command
 ```
+
+## Default permissions
 
 The default permissions are as follows:
 
