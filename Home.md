@@ -2,3 +2,6 @@ Welcome to the Stargate Wiki. The wiki should give a more structured overview th
 
 Sections:
 * [Permissions](Permissions)
+* [Gates](Gates)
+* [Configuration](Configuration)
+* [Message Customization](Message-Customization)
