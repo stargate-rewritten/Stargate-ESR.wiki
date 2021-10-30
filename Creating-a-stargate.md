@@ -3,7 +3,7 @@ Sections:
 * [Sign layout](#sign-layout)
 * [Gate networks](#gate-networks)
 * [Fixed gates](#fixed-gates)
-* Hidden Gates
+* [Hidden Gates](#hidden-gates)
 
 ## Building a gate:
 
