@@ -1,4 +1,4 @@
-Sections:
+#### Sections:
 * [Building a gate](#building-a-gate)
 * [Sign layout](#sign-layout)
 * [Gate networks](#gate-networks)
