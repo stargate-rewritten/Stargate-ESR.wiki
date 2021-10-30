@@ -1,4 +1,4 @@
-# Message Customization
+## Message Customization
 
 It is possible to customize all the messages Stargate displays, including the \[Stargate] prefix. You can find the
 strings in plugins/Stargate/lang/chosenLanguage.txt.
