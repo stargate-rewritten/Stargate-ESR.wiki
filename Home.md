@@ -41,6 +41,7 @@ Welcome to the Stargate Wiki. The wiki should give a more structured overview th
         * [Underwater Portals](Creating-a-custom-gate-layout#underwater-portals)
         * [Economy Support](Creating-a-custom-gate-layout#economy-support)
 * [Configuration](Configuration)
+* [Coloring](Coloring)
 * [Message Customization](Message-Customization)
 * [Migration](Migration)
 * [API](API)
