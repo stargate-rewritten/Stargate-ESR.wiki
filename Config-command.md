@@ -12,4 +12,4 @@ For languages, all available languages (de, en, es, fr, hu, it, nb-no, nl, nn-no
 
 The default network should be max 11 characters, and contain no special characters ('|',':','#').
 
-The folders should be valid folders and are relative to the server folder. Using ../ or ..\ is not allowed when not editing the config file directly.
+The folders should be valid folders and are relative to the server folder. Using ../ or ..\ is not allowed unless you edit the config file directly.
