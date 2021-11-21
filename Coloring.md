@@ -10,5 +10,3 @@ The available colors are: AQUA, BLACK, BLUE, DARK_AQUA, DARK_BLUE, DARK_GRAY, DA
 
 ### Coloring of gate names and networks
 The color of gate names and network names can be set by using the '&' character followed by the character defining the color (a-f, 0-9).
-
-Warning: When coloring the network name, the color matters in the definition of the network. If a network is &4warps and another is &1warps, they will be treated as different networks.
