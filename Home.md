@@ -42,7 +42,6 @@ Welcome to the Stargate Wiki. The wiki should give a more structured overview th
         * [Gate networks](Creating-a-stargate#gate-networks)
         * [Fixed gates](Creating-a-stargate#fixed-gates)
         * [Hidden Gates](Creating-a-stargate#hidden-gates)
-    * [Using a stargate](Using-a-stargate)
     * [Creating a custom gate layout](Creating-a-custom-gate-layout)
         * [Creating a custom gate layout](Creating-a-custom-gate-layout#creating-a-custom-gate-layout)
         * [Buttons](Creating-a-custom-gate-layout#buttons)
