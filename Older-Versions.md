@@ -1,0 +1,16 @@
+> **Note**
+> <br>Stargate's latest releases can be found [here](https://github.com/stargate-rewritten/Stargate-ESR/releases).<br>
+> Currently, the latest releases support versions 1.17+.
+
+> **Warning**
+> <br>*This page details an Extended Support Release program distributing preferred builds for older versions*<br>
+> ### ***These builds are not actively developed; they are minimally supported and will only receive hotfixes for critical bugs***<br>
+> We strongly advise against running outdated; these older versions are only provided for continuity.
+
+**Stargate Version**|**Oldest Supported MineCraft Version**|**Newest Supported MineCraft Version**|**Download**
+:-----:|:-----:|:-----:|:-----:
+`0.6.11.X`|(Beta) `b1.1`<br>*(Hmod 133)*|`1.0`<br>*(Hmod/CanaryMod 137)*|Link
+`0.7.10.X`|`1.1`|`1.4.7`|Link
+`0.8.1.X`|`1.5.2`|`1.7.10`|Link
+`0.9.5.X`|`1.8.8`|`1.12.2`|Link
+`0.10.9.X`|`1.13.2`|`1.16.5`|Link
