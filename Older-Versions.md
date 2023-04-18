@@ -5,8 +5,8 @@
 > **Warning**
 > <br>*This page details an Extended Support Release program distributing preferred builds for older versions*<br>
 >
-> ***__These builds are not actively developed__***<br>
-> ***they are minimally supported and will only receive hotfixes for critical bugs***<br>
+> ***__These builds are not actively developed__;***<br>
+> ***They are minimally supported and will only receive hotfixes for critical bugs***<br>
 >
 > We strongly advise against running outdated; these older versions are only provided for continuity.
 
