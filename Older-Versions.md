@@ -16,7 +16,7 @@
 `0.7.10.X-ESR`|`1.1`|`1.4.7`|[Link](https://github.com/stargate-rewritten/Stargate-ESR/releases/tag/0.7.10.1)
 `0.8.1.X-ESR`|`1.5.2`|`1.7.10`|[Link](https://github.com/stargate-rewritten/Stargate-ESR/releases/tag/0.8.1.1)
 `0.9.5.X-ESR`|`1.8.8`|`1.12.2`|[Link](https://github.com/stargate-rewritten/Stargate-ESR/releases/tag/0.9.5.1)
-`0.10.9.X-ESR`|`1.13.2`|`1.16.5`|Link
+`0.10.9.X-ESR`|`1.13.2`|`1.16.5`|[Link](https://github.com/stargate-rewritten/Stargate-ESR/releases/tag/0.10.9.1)
 
 Useful Resources:
  - [The modding community for ancient MC Versions (<r1.1)](https://modification-station.net/)
