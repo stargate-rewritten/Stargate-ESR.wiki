@@ -12,7 +12,7 @@
 
 **Stargate Version**|**Oldest Supported MineCraft Version**|**Newest Supported MineCraft Version**|**Download**
 :-----:|:-----:|:-----:|:-----:
-`0.0.3.X-ESR`|(Beta) `b1.1`<br>*(Hmod 133)*|`1.0`<br>*(Hmod/CanaryMod 137)*|Link
+`0.0.3.X-ESR`|(Beta) `b1.1`<br>*(Hmod 133)*|`1.0`<br>*(Hmod/CanaryMod 137)*|[Link](https://github.com/stargate-rewritten/Stargate-Hmod/releases)
 `0.7.10.X-ESR`|`1.1`|`1.4.7`|Link
 `0.8.1.X-ESR`|`1.5.2`|`1.7.10`|Link
 `0.9.5.X-ESR`|`1.8.8`|`1.12.2`|Link
