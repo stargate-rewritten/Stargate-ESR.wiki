@@ -1,5 +1,5 @@
 > **Note**
-> <br>Stargate's latest releases can be found [here](https://github.com/stargate-rewritten/Stargate-ESR/releases).<br>
+> <br>Stargate's latest releases can be found [here](https://sgreeritten.org/download).<br>
 > Currently, the latest releases support versions 1.17+.
 
 > **Warning**
