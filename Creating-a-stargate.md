@@ -35,7 +35,7 @@ section). See the Custom Gate Layout section to learn how to add custom gates.
     - 'N' is for hiding the network name
     - 'R' is for random gates. These follow standard permissions of gates, but have a random exit location every time a
       player enters. (Implicitly always on)
-    - 'U' is for a gate connecting to another through bungee (Implicitly always on)
+    - 'U' is for a gate connecting to another through bungee¹ (Implicitly always on)
     - 'I' is for a silent gate, which does not output anything to the chat while teleporting. Increases immersion
     - 'E' is for a gate without a sign. Only for fixed stargates
 
@@ -49,7 +49,7 @@ characters used for the color code.
 - You can specify (and create) your own network on the third line of the sign when making a new gate.
 - Gates on one network will not see gates on the second network, and vice versa.
 - Gates on different worlds, but in the same network, will see each other.
-- If the gate is a bungee gate, the network name should be the name of the server as displayed when typing /servers
+- If the gate is a bungee¹ gate, the network name should be the name of the server as displayed when typing /servers
 
 #### Fixed gates:
 
@@ -58,10 +58,13 @@ characters used for the color code.
   however.
 - To create a fixed gate, specify a destination on the second line of the stargate sign.
 - Set the 4th line of the stargate sign to "A" to enable an always-open fixed gate.
-- A bungee gate is always automatically a fixed gate
+- A bungee¹ gate is always automatically a fixed gate
 
 #### Hidden Gates:
 
 - Hidden gates are like normal gates, but only show on the destination list of other gates under certain conditions.
 - A hidden gate is only visible to the creator of the gate, or somebody with the stargate.hidden permission.
 - Set the 4th line of the stargate sign to 'H' to make it a hidden gate.
+
+
+¹ This works with velocity, but requires the [bungeebark](https://modrinth.com/plugin/bungeebark) plugin to be installed on the proxy.
