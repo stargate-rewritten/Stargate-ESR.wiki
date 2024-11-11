@@ -9,7 +9,7 @@ Highly capable, simple to use, with robust network capabilities and extensive cu
 - **Ability to include #Tags in gate designs**. (Ability to include material lists as valid options within a format)
 - **Message customization**
 - **Multiple built-in languages** (de, en, es, fr, hu, it, ja, nb-no, nl, nn-no, pt-br, ru, zh_cn)
-- **Teleport across worlds or servers** (BungeeCord supported)
+- **Teleport across worlds or servers** (Bungeecord and velocity¹ supported!)
 - **Vehicle teleportation** -- teleport minecarts, boats, horses, pigs and striders
 - **Leashed teleportation** -- teleport any creature in a leash with the player
 - **Underwater portals** -- portals can be placed underwater as long as a waterproof button is used
@@ -20,6 +20,8 @@ Highly capable, simple to use, with robust network capabilities and extensive cu
   type basis
 - **RGB and dye support** -- Signs can use RGB colors (using hex codes) as their main and highlighting colors, and can
   also be dyed on a per-sign basis.
+
+¹ Requires [bungeebark](https://modrinth.com/plugin/bungeebark)
 
 ## Background
 - This plugin was originally TheDgtl's Bukkit port of the Stargate plugin for hMod by Dinnerbone.
