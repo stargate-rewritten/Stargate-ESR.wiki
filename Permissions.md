@@ -5,6 +5,8 @@
 
 ## Easy setup permission groups
 
+These are only available from version `0.11.5.12`
+
 Note: These permission groups inherit from each other (builder has player's permissions and admin has builder's
 permissions), so you only need the most permissive one.
 
