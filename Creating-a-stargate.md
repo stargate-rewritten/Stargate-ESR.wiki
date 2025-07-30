@@ -7,9 +7,8 @@
 
 ## Building a gate:
 
-There are currently three default gate configurations. They all use the same structure as a standard nether portal. One
-gate is using obsidian blocks, one is using end bricks and the last uses sea lanterns. Only the sea lantern one can be
-used underwater. You must put a sign on one of the blocks in the middle of the layout to activate the portal (see next
+There are currently five default gate configurations. You can check out their designs in `plugins/Stargate/gates` One
+gate is using obsidian blocks in the same configuration as a standard nether portal, one is using end bricks, one uses sea lanterns, one is wider and uses a mix of obsidian and glowstone and the last one is also wide, and uses any kind of wool (with corners). The sea lantern one is made to be put underwater, but any gate can be used underwater if you place a water-resistant button (like a coral) on the Stargate before activating it. You must put a sign on one of the blocks in the middle of the layout to activate the portal (see next
 section). See the Custom Gate Layout section to learn how to add custom gates.
 
 ```
